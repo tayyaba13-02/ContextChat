@@ -1,0 +1,30 @@
+# Dependencies
+frontend/node_modules/
+backend/env/
+backend/venv/
+backend/.venv/
+backend/__pycache__/
+*.pyc
+*.pyo
+
+# Environment Variables
+backend/.env
+.env
+.env.local
+
+# Databases
+backend/chroma_db/
+*.sqlite3
+*.db
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Build Output
+frontend/dist/
+frontend/build/
+*.log
+
+# Personal Guides
+LOOM_AND_GITHUB_GUIDE.md
