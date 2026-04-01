@@ -26,5 +26,4 @@ frontend/dist/
 frontend/build/
 *.log
 
-# Personal Guides
-LOOM_AND_GITHUB_GUIDE.md
+
